@@ -72,11 +72,9 @@
     }
 
     .card-title {
-      font-size: 0.75rem;
+      font-size: 0.9rem;
       font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--gray-400);
+      color: var(--gray-700);
       margin-bottom: 14px;
     }
 
@@ -165,11 +163,9 @@
     /* ── Scenario comparison ── */
     .scenarios-header {
       margin-top: 20px;
-      font-size: 0.75rem;
+      font-size: 0.875rem;
       font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--gray-400);
+      color: var(--gray-700);
       padding: 0 2px;
     }
 
@@ -258,8 +254,7 @@
     }
     .s-total-box.tax     { background: var(--red-light); }
     .s-total-box.net     { background: var(--green-light); }
-    .s-total-box .t-label{ font-size: 0.72rem; font-weight: 600; text-transform: uppercase;
-                           letter-spacing: 0.04em; margin-bottom: 3px; }
+    .s-total-box .t-label{ font-size: 0.75rem; font-weight: 600; margin-bottom: 3px; }
     .s-total-box.tax  .t-label { color: var(--red);   }
     .s-total-box.net  .t-label { color: var(--green); }
     .s-total-box .t-value{ font-size: 1.05rem; font-weight: 700; }
@@ -393,7 +388,7 @@
       margin-top: 10px;
     }
     .be-box { background: white; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
-    .be-box-hdr { padding: 9px 14px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+    .be-box-hdr { padding: 9px 14px; font-size: 0.8rem; font-weight: 600; }
     .be-box.st .be-box-hdr { background: var(--orange-light); color: var(--orange); }
     .be-box.lt .be-box-hdr { background: var(--green-light);  color: var(--green);  }
     .be-box-body { padding: 10px 14px; }
@@ -519,7 +514,7 @@
 
     <div class="two-col" style="margin-top:12px;">
       <div class="field">
-        <label>Ordinary Income Rate <span class="hint">(override)</span></label>
+        <label>Ordinary Income Rate</label>
         <select id="ordinaryRate">
           <option value="0.10">10%</option>
           <option value="0.12">12%</option>
@@ -531,7 +526,7 @@
         </select>
       </div>
       <div class="field">
-        <label>Long-Term Cap Gains Rate <span class="hint">(override)</span></label>
+        <label>Long-Term Cap Gains Rate</label>
         <select id="ltcgRate">
           <option value="0.00">0%</option>
           <option value="0.15" selected>15%</option>
@@ -539,7 +534,7 @@
         </select>
       </div>
     </div>
-    <small class="field-hint" style="margin-top:6px;display:block;">Based on 2026 IRS brackets (One Big Beautiful Bill Act). Enter salary to auto-detect your rates, or override manually.</small>
+    <small class="field-hint" style="margin-top:6px;display:block;">Based on 2026 IRS brackets. Enter your gross salary above to calculate your marginal rates, or select them manually.</small>
   </div>
 
   <!-- Scenario comparison -->
@@ -608,7 +603,7 @@
         </select>
       </div>
     </div>
-    <small class="field-hint" style="margin-top:6px;display:block;">Based on 2026 IRS brackets (One Big Beautiful Bill Act). Enter salary to auto-detect your rates, or override manually.</small>
+    <small class="field-hint" style="margin-top:6px;display:block;">Based on 2026 IRS brackets. Enter your gross salary above to calculate your marginal rates, or select them manually.</small>
   </div>
 
   <!-- Stock Details -->
